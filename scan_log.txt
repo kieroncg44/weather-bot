@@ -21547,3 +21547,273 @@ Weather bot scan  2026-11-29 03:31 UTC   (paper trading only)
   New Orleans    2026-11-29  75-76°       BUY NO  @ 58¢  edge +8¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 877    Still open: 18
+Total P&L:      $-312.08   on $3476.10 risked  (ROI -9.0%)
+Win rate:       328/877 = 37%   (model expected 53%)
+
+By city:
+  San Francisco   42 trades   $  +36.74
+  Houston         31 trades   $  +29.87
+  New York        41 trades   $  +21.94
+  Denver          35 trades   $  +13.31
+  Las Vegas       41 trades   $  +12.72
+  Washington DC   40 trades   $  +10.87
+  Philadelphia    41 trades   $   +6.23
+  Los Angeles     43 trades   $   +5.18
+  Las Vegas low    5 trades   $   +2.68
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Miami           35 trades   $   -1.19
+  Los Angeles low   4 trades   $   -1.66
+  Philadelphia low   5 trades   $   -2.15
+  Atlanta low      5 trades   $   -4.57
+  Seattle         40 trades   $   -5.31
+  Boston          41 trades   $   -6.88
+  San Francisco low   6 trades   $   -7.37
+  Minneapolis low   3 trades   $   -8.07
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  Oklahoma City   39 trades   $  -10.95
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  Austin          35 trades   $  -13.68
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  Chicago         42 trades   $  -25.22
+  Atlanta         35 trades   $  -27.34
+  Minneapolis     42 trades   $  -28.47
+  Phoenix         39 trades   $  -29.57
+  San Antonio     41 trades   $  -51.13
+  Dallas          37 trades   $  -51.38
+  New Orleans     34 trades   $  -54.08
+
+Forecast error (actual minus our forecast, °F):
+  Atlanta        avg +3.5 over 1 day(s)
+  Austin         avg +0.8 over 1 day(s)
+  Boston         avg +1.3 over 1 day(s)
+  Chicago        avg +4.6 over 1 day(s)
+  Dallas         avg +1.2 over 1 day(s)
+  Las Vegas      avg -4.5 over 1 day(s)
+  Los Angeles    avg -1.3 over 1 day(s)
+  Miami          avg +2.1 over 1 day(s)
+  Minneapolis    avg +5.2 over 1 day(s)
+  New York       avg +0.7 over 1 day(s)
+  Philadelphia   avg +3.0 over 1 day(s)
+  Phoenix        avg -0.1 over 1 day(s)
+  San Antonio    avg +0.3 over 1 day(s)
+  San Francisco  avg -1.6 over 1 day(s)
+  Seattle        avg -1.1 over 1 day(s)
+  Washington DC  avg +6.8 over 1 day(s)
+Once a city has 10+ days, put its average into BIAS_F in config.py.
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-11-29 20:22 UTC   (paper trading only)
+
+  New York  Mon Nov 30   forecast high 57.4°F  (range 55-60, anchored)
+    bracket          model yes ask  no ask   signal
+    56° or below       25%     3¢    98¢    
+    57-58°             55%    17¢    84¢    BUY YES @ 17¢  edge +18¢
+    59-60°             19%    57¢    44¢    BUY NO @ 44¢  edge +16¢
+    61-62°              1%    24¢    77¢    BUY NO @ 77¢  edge +10¢
+    63-64°              0%     2¢    99¢    
+    65° or above        0%     1¢   100¢    
+
+  Chicago  Mon Nov 30   forecast high 39.0°F  (range 36-42, anchored)
+    bracket          model yes ask  no ask   signal
+    38° or below       33%     2¢    99¢    
+    39-40°             55%    11¢    90¢    
+    41-42°             12%    62¢    39¢    
+    43-44°              1%    29¢    72¢    BUY NO @ 72¢  edge +12¢
+    45-46°              0%     2¢    99¢    
+    47° or above        0%     1¢   100¢    
+
+  Miami  Mon Nov 30   forecast high 82.2°F  (range 78-85, anchored)
+    bracket          model yes ask  no ask   signal
+    80° or below       10%     2¢    99¢    
+    81-82°             47%     7¢    94¢    BUY YES @ 7¢  edge +19¢
+    83-84°             37%    35¢    66¢    
+    85-86°              6%    55¢    51¢    BUY NO @ 51¢  edge +18¢
+    87-88°              0%     7¢    94¢    
+    89° or above        0%     1¢   100¢    
+
+  Austin  Mon Nov 30   forecast high 63.4°F  (range 58-68, anchored)
+    bracket          model yes ask  no ask   signal
+    61° or below        8%     2¢    99¢    
+    62-63°             50%     3¢    98¢    
+    64-65°             32%    64¢    37¢    BUY NO @ 37¢  edge +14¢
+    66-67°              9%    37¢    64¢    BUY NO @ 64¢  edge +12¢
+    68-69°              2%     2¢    99¢    
+    70° or above        0%     1¢   100¢    
+
+  Los Angeles  Mon Nov 30   forecast high 68.8°F  (range 65-73, anchored)
+    bracket          model yes ask  no ask   signal
+    66° or below        8%     3¢    98¢    
+    67-68°             36%    34¢    67¢    
+    69-70°             44%    59¢    43¢    
+    71-72°             12%    10¢    91¢    
+    73-74°              1%     2¢    99¢    
+    75° or above        0%     1¢   100¢    
+
+  Denver  Mon Nov 30   forecast high 58.7°F  (range 53-62, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below        6%     1¢   100¢    
+    55-56°             11%     4¢    97¢    
+    57-58°             20%    17¢    87¢    
+    59-60°             42%    48¢    54¢    
+    61-62°             19%    33¢    69¢    
+    63° or above        1%     4¢    97¢    
+
+  Philadelphia  Mon Nov 30   forecast high 60.6°F  (range 57-63, anchored)
+    bracket          model yes ask  no ask   signal
+    57° or below        1%     2¢    99¢    
+    58-59°             18%     4¢    97¢    
+    60-61°             55%    43¢    61¢    
+    62-63°             26%    51¢    51¢    BUY NO @ 51¢  edge +9¢
+    64-65°              1%     7¢    94¢    
+    66° or above        0%     2¢    99¢    
+
+  Phoenix  Mon Nov 30   forecast high 74.9°F  (range 72-77, anchored)
+    bracket          model yes ask  no ask   signal
+    73° or below       18%     2¢    99¢    
+    74-75°             49%    37¢    64¢    
+    76-77°             29%    61¢    40¢    BUY NO @ 40¢  edge +14¢
+    78-79°              4%     6¢    96¢    
+    80-81°              0%     1¢   100¢    
+    82° or above        0%     1¢   100¢    
+
+  Houston  Mon Nov 30   forecast high 62.9°F  (range 58-68, anchored)
+    bracket          model yes ask  no ask   signal
+    60° or below        6%     2¢    99¢    
+    61-62°             40%     3¢    98¢    
+    63-64°             36%    57¢    44¢    BUY NO @ 44¢  edge +8¢
+    65-66°             13%    39¢    67¢    BUY NO @ 67¢  edge +7¢
+    67-68°              4%     3¢    98¢    
+    69° or above        0%     1¢   100¢    
+
+  Dallas  Mon Nov 30   forecast high 60.1°F  (range 53-63, anchored)
+    bracket          model yes ask  no ask   signal
+    57° or below        4%     1¢   100¢    
+    58-59°             24%     2¢    99¢    
+    60-61°             58%    29¢    76¢    BUY YES @ 29¢  edge +12¢
+    62-63°             14%    64¢    37¢    
+    64-65°              0%     7¢    94¢    
+    66° or above        0%     2¢    99¢    
+
+  San Antonio  Mon Nov 30   forecast high 63.0°F  (range 59-67, anchored)
+    bracket          model yes ask  no ask   signal
+    60° or below        5%     2¢    99¢    
+    61-62°             35%     2¢    99¢    
+    63-64°             43%    53¢    48¢    
+    65-66°             16%    47¢    56¢    BUY NO @ 56¢  edge +12¢
+    67-68°              2%     2¢    99¢    
+    69° or above        0%     1¢   100¢    
+
+  Minneapolis  Mon Nov 30   forecast high 38.6°F  (range 35-42, anchored)
+    bracket          model yes ask  no ask   signal
+    35° or below        3%     2¢    99¢    
+    36-37°             23%    14¢    90¢    
+    38-39°             42%    59¢    42¢    
+    40-41°             26%    28¢    76¢    
+    42-43°              6%     4¢    98¢    
+    44° or above        0%     1¢   100¢    
+
+  Oklahoma City  Mon Nov 30   forecast high 56.0°F  (range 50-59, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below       17%     2¢    99¢    
+    55-56°             47%     5¢    97¢    
+    57-58°             31%    54¢    47¢    BUY NO @ 47¢  edge +9¢
+    59-60°              5%    40¢    63¢    BUY NO @ 63¢  edge +13¢
+    61-62°              0%     3¢    98¢    
+    63° or above        0%     1¢   100¢    
+
+  San Francisco  Mon Nov 30   forecast high 61.2°F  (range 58-64, anchored)
+    bracket          model yes ask  no ask   signal
+    58° or below        2%     2¢    99¢    
+    59-60°             27%     3¢    98¢    
+    61-62°             56%    47¢    58¢    
+    63-64°             15%    48¢    53¢    BUY NO @ 53¢  edge +14¢
+    65-66°              0%     3¢    98¢    
+    67° or above        0%     2¢    99¢    
+
+  Washington DC  Mon Nov 30   forecast high 60.6°F  (range 57-64, anchored)
+    bracket          model yes ask  no ask   signal
+    57° or below        2%     2¢    99¢    
+    58-59°             20%     4¢    98¢    
+    60-61°             49%    30¢    74¢    BUY YES @ 30¢  edge +7¢
+    62-63°             23%    57¢    45¢    BUY NO @ 45¢  edge +14¢
+    64-65°              4%    15¢    86¢    
+    66° or above        0%     2¢    99¢    
+
+  Boston  Mon Nov 30   forecast high 58.9°F  (range 55-65, anchored)
+    bracket          model yes ask  no ask   signal
+    56° or below        9%     2¢    99¢    
+    57-58°             33%    25¢    76¢    
+    59-60°             39%    52¢    51¢    
+    61-62°             16%    23¢    79¢    
+    63-64°              3%     3¢    98¢    
+    65° or above        1%     2¢    99¢    
+
+  Seattle  Mon Nov 30   forecast high 51.4°F  (range 48-56, anchored)
+    bracket          model yes ask  no ask   signal
+    48° or below        4%     2¢    99¢    
+    49-50°             30%     3¢    98¢    
+    51-52°             40%    43¢    61¢    
+    53-54°             20%    51¢    54¢    BUY NO @ 54¢  edge +10¢
+    55-56°              5%     9¢    93¢    
+    57° or above        0%     2¢    99¢    
+
+  Las Vegas  Mon Nov 30   forecast high 67.8°F  (range 62-71, anchored)
+    bracket          model yes ask  no ask   signal
+    63° or below       12%     1¢   100¢    
+    64-65°             12%     4¢    97¢    
+    66-67°              8%    19¢    87¢    
+    68-69°             39%    53¢    51¢    
+    70-71°             28%    27¢    80¢    
+    72° or above        1%     2¢    99¢    
+
+  Atlanta  Mon Nov 30   forecast high 51.9°F  (range 50-56, anchored)
+    bracket          model yes ask  no ask   signal
+    53° or below       84%     1¢   100¢    
+    54-55°             14%     3¢    98¢    
+    56-57°              2%    36¢    67¢    BUY NO @ 67¢  edge +13¢
+    58-59°              0%    50¢    56¢    BUY NO @ 56¢  edge +19¢
+    60-61°              0%    15¢    88¢    
+    62° or above        0%     2¢    99¢    
+
+  New Orleans  Mon Nov 30   forecast high 57.0°F  (range 54-63, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below        9%     2¢    99¢    
+    55-56°             44%     8¢    94¢    BUY YES @ 8¢  edge +17¢
+    57-58°             26%    47¢    59¢    
+    59-60°             10%    52¢    56¢    BUY NO @ 56¢  edge +13¢
+    61-62°              9%     6¢    96¢    
+    63° or above        2%     2¢   100¢    
+
+============================================================
+15 new paper trade(s) logged to paper_trades.csv:
+  New York       2026-11-30  57-58°       BUY YES @ 17¢  edge +18¢
+  Chicago        2026-11-30  43-44°       BUY NO  @ 72¢  edge +12¢
+  Miami          2026-11-30  81-82°       BUY YES @ 7¢  edge +19¢
+  Austin         2026-11-30  64-65°       BUY NO  @ 37¢  edge +14¢
+  Philadelphia   2026-11-30  62-63°       BUY NO  @ 51¢  edge +9¢
+  Phoenix        2026-11-30  76-77°       BUY NO  @ 40¢  edge +14¢
+  Houston        2026-11-30  63-64°       BUY NO  @ 44¢  edge +8¢
+  Dallas         2026-11-30  60-61°       BUY YES @ 29¢  edge +12¢
+  San Antonio    2026-11-30  65-66°       BUY NO  @ 56¢  edge +12¢
+  Oklahoma City  2026-11-30  59-60°       BUY NO  @ 63¢  edge +14¢
+  San Francisco  2026-11-30  63-64°       BUY NO  @ 53¢  edge +14¢
+  Washington DC  2026-11-30  62-63°       BUY NO  @ 45¢  edge +14¢
+  Seattle        2026-11-30  53-54°       BUY NO  @ 54¢  edge +10¢
+  Atlanta        2026-11-30  58-59°       BUY NO  @ 56¢  edge +19¢
+  New Orleans    2026-11-30  55-56°       BUY YES @ 8¢  edge +17¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
