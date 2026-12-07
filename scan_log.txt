@@ -25343,3 +25343,240 @@ Weather bot scan  2026-12-06 20:19 UTC   (paper trading only)
   New Orleans    2026-12-07  69-70°       BUY NO  @ 53¢  edge +20¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 994    Still open: 33
+Total P&L:      $-330.69   on $3977.90 risked  (ROI -8.3%)
+Win rate:       378/994 = 38%   (model expected 54%)
+
+By city:
+  San Francisco   49 trades   $  +36.53
+  New York        47 trades   $  +25.30
+  Houston         37 trades   $  +20.73
+  Las Vegas       46 trades   $  +20.21
+  Philadelphia    48 trades   $  +19.71
+  Washington DC   45 trades   $  +13.48
+  Denver          41 trades   $  +10.43
+  Las Vegas low    5 trades   $   +2.68
+  Boston          46 trades   $   +1.18
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Los Angeles low   4 trades   $   -1.66
+  Philadelphia low   5 trades   $   -2.15
+  Oklahoma City   45 trades   $   -3.59
+  Atlanta low      5 trades   $   -4.57
+  Seattle         46 trades   $   -6.63
+  San Francisco low   6 trades   $   -7.37
+  Minneapolis low   3 trades   $   -8.07
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  Austin          40 trades   $  -12.14
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  Phoenix         46 trades   $  -17.28
+  Los Angeles     49 trades   $  -17.41
+  Miami           42 trades   $  -25.45
+  Atlanta         41 trades   $  -29.53
+  Chicago         47 trades   $  -32.80
+  Minneapolis     47 trades   $  -37.96
+  Dallas          43 trades   $  -42.49
+  San Antonio     47 trades   $  -47.14
+  New Orleans     39 trades   $  -62.10
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-12-07 04:03 UTC   (paper trading only)
+
+  New York  Mon Dec 07   forecast high 65.5°F  (range 62-68, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below       49%    44¢    57¢    
+    66-67°             45%    49¢    52¢    
+    68-69°              6%     9¢    92¢    
+    70-71°              0%     2¢    99¢    
+    72-73°              0%     1¢   100¢    
+    74° or above        0%     1¢   100¢    
+
+  Chicago  Mon Dec 07   forecast high 40.5°F  (range 37-43, anchored)
+    bracket          model yes ask  no ask   signal
+    38° or below        5%     2¢    99¢    
+    39-40°             46%     8¢    93¢    BUY YES @ 8¢  edge +18¢
+    41-42°             44%    59¢    42¢    
+    43-44°              6%    32¢    69¢    BUY NO @ 69¢  edge +11¢
+    45-46°              0%     2¢    99¢    
+    47° or above        0%     1¢   100¢    
+
+  Miami  Mon Dec 07   forecast high 84.4°F  (range 82-88, anchored)
+    bracket          model yes ask  no ask   signal
+    81° or below        3%     1¢   100¢    
+    82-83°             34%     2¢    99¢    
+    84-85°             35%    44¢    59¢    
+    86-87°             20%    51¢    50¢    BUY NO @ 50¢  edge +13¢
+    88-89°              8%     5¢    96¢    
+    90° or above        0%     1¢   100¢    
+
+  Austin  Mon Dec 07   forecast high 59.2°F  (range 54-64, anchored)
+    bracket          model yes ask  no ask   signal
+    57° or below       10%     2¢    99¢    
+    58-59°             49%    23¢    79¢    BUY YES @ 23¢  edge +11¢
+    60-61°             33%    70¢    32¢    BUY NO @ 32¢  edge +15¢
+    62-63°              6%    12¢    89¢    
+    64-65°              2%     1¢   100¢    
+    66° or above        0%     1¢   100¢    
+
+  Los Angeles  Mon Dec 07   forecast high 69.8°F  (range 68-73, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        0%     1¢   100¢    
+    65-66°              1%     1¢   100¢    
+    67-68°             26%     3¢    98¢    
+    69-70°             39%    62¢    39¢    BUY NO @ 39¢  edge +9¢
+    71-72°             27%    36¢    65¢    
+    73° or above        8%     1¢   100¢    
+
+  Denver  Mon Dec 07   forecast high 40.5°F  (range 34-45, anchored)
+    bracket          model yes ask  no ask   signal
+    36° or below        2%     2¢    99¢    
+    37-38°             11%     4¢    97¢    
+    39-40°             34%    18¢    84¢    BUY YES @ 18¢  edge +6¢
+    41-42°             41%    42¢    59¢    
+    43-44°             11%    26¢    75¢    
+    45° or above        1%     4¢    97¢    
+
+  Philadelphia  Mon Dec 07   forecast high 64.7°F  (range 62-67, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below       71%    20¢    83¢    
+    66-67°             27%    61¢    40¢    BUY NO @ 40¢  edge +14¢
+    68-69°              1%    19¢    82¢    BUY NO @ 82¢  edge +7¢
+    70-71°              0%     2¢    99¢    
+    72-73°              0%     1¢   100¢    
+    74° or above        0%     1¢   100¢    
+
+  Phoenix  Mon Dec 07   forecast high 68.8°F  (range 67-71, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        0%     1¢   100¢    
+    65-66°              2%     2¢    99¢    
+    67-68°             39%    34¢    67¢    
+    69-70°             52%    66¢    39¢    
+    71-72°              6%     2¢    99¢    
+    73° or above        0%     1¢   100¢    
+
+  Houston  Mon Dec 07   forecast high 59.4°F  (range 57-66, anchored)
+    bracket          model yes ask  no ask   signal
+    59° or below       63%    34¢    73¢    BUY YES @ 34¢  edge +11¢
+    60-61°             23%    45¢    56¢    BUY NO @ 56¢  edge +8¢
+    62-63°              9%    22¢    84¢    
+    64-65°              4%     7¢    96¢    
+    66-67°              1%     1¢   100¢    
+    68° or above        0%     1¢   100¢    
+
+  Dallas  Mon Dec 07   forecast high 53.2°F  (range 49-57, anchored)
+    bracket          model yes ask  no ask   signal
+    49° or below        1%     1¢   100¢    
+    50-51°              9%     2¢    99¢    
+    52-53°             55%    15¢    88¢    BUY YES @ 15¢  edge +18¢
+    54-55°             27%    64¢    38¢    BUY NO @ 38¢  edge +15¢
+    56-57°              7%    20¢    82¢    
+    58° or above        1%     1¢   100¢    
+
+  San Antonio  Mon Dec 07   forecast high 61.7°F  (range 56-66, anchored)
+    bracket          model yes ask  no ask   signal
+    59° or below        7%     2¢    99¢    
+    60-61°             36%    42¢    63¢    
+    62-63°             46%    53¢    52¢    
+    64-65°              8%     5¢    96¢    
+    66-67°              3%     1¢   100¢    
+    68° or above        0%     1¢   100¢    
+
+  Minneapolis  Mon Dec 07   forecast high 42.9°F  (range 41-45, anchored)
+    bracket          model yes ask  no ask   signal
+    40° or below        3%     2¢    99¢    
+    41-42°             35%     7¢    94¢    BUY YES @ 7¢  edge +13¢
+    43-44°             55%    37¢    70¢    
+    45-46°              7%    52¢    49¢    BUY NO @ 49¢  edge +20¢
+    47-48°              0%     4¢    97¢    
+    49° or above        0%     1¢   100¢    
+
+  Oklahoma City  Mon Dec 07   forecast high 46.7°F  (range 44-50, anchored)
+    bracket          model yes ask  no ask   signal
+    43° or below        0%     2¢    99¢    
+    44-45°             14%     2¢    99¢    
+    46-47°             62%    18¢    85¢    
+    48-49°             20%    60¢    42¢    BUY NO @ 42¢  edge +16¢
+    50-51°              2%    28¢    78¢    BUY NO @ 78¢  edge +7¢
+    52° or above        0%     1¢   100¢    
+
+  San Francisco  Mon Dec 07   forecast high 59.7°F  (range 57-63, anchored)
+    bracket          model yes ask  no ask   signal
+    55° or below        0%     2¢    99¢    
+    56-57°              7%     2¢    99¢    
+    58-59°             39%    46¢    57¢    
+    60-61°             39%    49¢    55¢    
+    62-63°             13%     6¢    95¢    
+    64° or above        0%     1¢   100¢    
+
+  Washington DC  Mon Dec 07   forecast high 61.5°F  (range 59-65, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below      100%    38¢    70¢    
+    66-67°              0%    48¢    59¢    BUY NO @ 59¢  edge +17¢
+    68-69°              0%    16¢    88¢    
+    70-71°              0%     6¢    97¢    
+    72-73°              0%     2¢    99¢    
+    74° or above        0%     1¢   100¢    
+
+  Boston  Mon Dec 07   forecast high 65.2°F  (range 59-68, anchored)
+    bracket          model yes ask  no ask   signal
+    62° or below        9%     2¢    99¢    
+    63-64°             19%     8¢    93¢    
+    65-66°             45%    48¢    53¢    
+    67-68°             25%    32¢    69¢    
+    69-70°              1%     8¢    94¢    
+    71° or above        0%     1¢   100¢    
+
+  Seattle  Mon Dec 07   forecast high 49.1°F  (range 47-51, anchored)
+    bracket          model yes ask  no ask   signal
+    47° or below        8%     2¢    99¢    
+    48-49°             53%    11¢    90¢    
+    50-51°             37%    75¢    31¢    BUY NO @ 31¢  edge +13¢
+    52-53°              2%    23¢    83¢    
+    54-55°              0%     2¢    99¢    
+    56° or above        0%     1¢   100¢    
+
+  Las Vegas  Mon Dec 07   forecast high 58.8°F  (range 57-61, anchored)
+    bracket          model yes ask  no ask   signal
+    56° or below        1%     2¢    99¢    
+    57-58°             42%    74¢    28¢    BUY NO @ 28¢  edge +13¢
+    59-60°             48%    26¢    76¢    BUY YES @ 26¢  edge +9¢
+    61-62°              9%     2¢    99¢    
+    63-64°              0%     1¢   100¢    
+    65° or above        0%     1¢   100¢    
+
+  Atlanta  Mon Dec 07   forecast high 67.9°F  (range 64-71, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below        7%     1¢   100¢    
+    66-67°             32%    14¢    88¢    BUY YES @ 14¢  edge +7¢
+    68-69°             46%    79¢    24¢    BUY NO @ 24¢  edge +13¢
+    70-71°             15%     8¢    94¢    
+    72-73°              0%     1¢   100¢    
+    74° or above        0%     1¢   100¢    
+
+  New Orleans  Mon Dec 07   forecast high 68.8°F  (range 64-71, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        2%     2¢    99¢    
+    65-66°              9%     3¢    98¢    
+    67-68°             27%    27¢    79¢    
+    69-70°             48%    63¢    40¢    
+    71-72°             14%     8¢    95¢    
+    73° or above        0%     1¢   100¢    
+
+============================================================
+1 new paper trade(s) logged to paper_trades.csv:
+  Denver         2026-12-07  39-40°       BUY YES @ 18¢  edge +6¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
