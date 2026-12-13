@@ -41,6 +41,7 @@ Atlanta,2026-12-06,71.0
 Atlanta,2026-12-07,68.0
 Atlanta,2026-12-08,64.0
 Atlanta,2026-12-09,53.0
+Atlanta,2026-12-11,55.0
 Atlanta low,2026-10-23,54.0
 Atlanta low,2026-10-24,51.0
 Atlanta low,2026-10-25,52.0
@@ -83,6 +84,7 @@ Austin,2026-12-05,85.0
 Austin,2026-12-06,74.0
 Austin,2026-12-07,57.0
 Austin,2026-12-10,69.0
+Austin,2026-12-11,71.0
 Austin low,2026-10-23,52.0
 Austin low,2026-10-24,53.0
 Austin low,2026-10-25,58.0
@@ -222,6 +224,7 @@ Dallas,2026-12-07,55.0
 Dallas,2026-12-08,60.0
 Dallas,2026-12-09,65.0
 Dallas,2026-12-10,63.0
+Dallas,2026-12-11,72.0
 Dallas low,2026-10-23,58.0
 Dallas low,2026-10-25,60.0
 Denver,2026-10-22,74.0
@@ -262,6 +265,7 @@ Denver,2026-12-07,43.0
 Denver,2026-12-08,38.0
 Denver,2026-12-09,48.0
 Denver,2026-12-10,57.0
+Denver,2026-12-11,61.0
 Denver low,2026-10-23,58.0
 Denver low,2026-10-24,37.0
 Denver low,2026-10-25,37.0
@@ -297,11 +301,13 @@ Houston,2026-11-30,64.0
 Houston,2026-12-01,75.0
 Houston,2026-12-02,77.0
 Houston,2026-12-03,81.0
+Houston,2026-12-04,86.0
 Houston,2026-12-05,82.0
 Houston,2026-12-06,78.0
 Houston,2026-12-07,61.0
 Houston,2026-12-08,59.0
 Houston,2026-12-10,69.0
+Houston,2026-12-11,69.0
 Houston low,2026-10-23,60.0
 Houston low,2026-10-25,64.0
 Las Vegas,2026-10-22,77.0
@@ -346,6 +352,7 @@ Las Vegas,2026-12-06,56.0
 Las Vegas,2026-12-07,57.0
 Las Vegas,2026-12-08,59.0
 Las Vegas,2026-12-10,62.0
+Las Vegas,2026-12-11,59.0
 Las Vegas low,2026-10-23,56.0
 Las Vegas low,2026-10-24,58.0
 Las Vegas low,2026-10-25,55.0
@@ -437,6 +444,7 @@ Miami,2026-12-07,86.0
 Miami,2026-12-08,87.0
 Miami,2026-12-09,85.0
 Miami,2026-12-10,87.0
+Miami,2026-12-11,71.0
 Miami low,2026-10-23,71.0
 Miami low,2026-10-24,71.0
 Miami low,2026-10-25,71.0
@@ -482,6 +490,7 @@ Minneapolis,2026-12-05,44.0
 Minneapolis,2026-12-07,45.0
 Minneapolis,2026-12-08,45.0
 Minneapolis,2026-12-10,41.0
+Minneapolis,2026-12-11,48.0
 Minneapolis low,2026-10-23,56.0
 Minneapolis low,2026-10-24,51.0
 New Orleans,2026-10-22,82.0
@@ -523,6 +532,7 @@ New Orleans,2026-12-06,82.0
 New Orleans,2026-12-07,68.0
 New Orleans,2026-12-09,59.0
 New Orleans,2026-12-10,67.0
+New Orleans,2026-12-11,62.0
 New Orleans low,2026-10-23,55.0
 New Orleans low,2026-10-25,64.0
 New York,2026-10-22,67.0
@@ -568,6 +578,7 @@ New York,2026-12-06,53.0
 New York,2026-12-08,49.0
 New York,2026-12-09,51.0
 New York,2026-12-10,50.0
+New York,2026-12-11,50.0
 New York low,2026-10-23,47.0
 New York low,2026-10-24,44.0
 New York low,2026-10-25,43.0
@@ -616,6 +627,7 @@ Oklahoma City,2026-12-07,49.0
 Oklahoma City,2026-12-08,54.0
 Oklahoma City,2026-12-09,57.0
 Oklahoma City,2026-12-10,57.0
+Oklahoma City,2026-12-11,65.0
 Oklahoma City low,2026-10-23,53.0
 Oklahoma City low,2026-10-24,52.0
 Oklahoma City low,2026-10-25,54.0
@@ -663,6 +675,7 @@ Philadelphia,2026-12-05,67.0
 Philadelphia,2026-12-06,59.0
 Philadelphia,2026-12-07,68.0
 Philadelphia,2026-12-09,52.0
+Philadelphia,2026-12-11,49.0
 Philadelphia low,2026-10-23,44.0
 Philadelphia low,2026-10-24,40.0
 Philadelphia low,2026-10-25,39.0
@@ -709,6 +722,7 @@ Phoenix,2026-12-06,66.0
 Phoenix,2026-12-08,68.0
 Phoenix,2026-12-09,68.0
 Phoenix,2026-12-10,74.0
+Phoenix,2026-12-11,71.0
 Phoenix low,2026-10-23,64.0
 Phoenix low,2026-10-24,63.0
 Phoenix low,2026-10-25,60.0
@@ -753,6 +767,7 @@ San Antonio,2026-12-05,84.0
 San Antonio,2026-12-06,75.0
 San Antonio,2026-12-07,62.0
 San Antonio,2026-12-10,71.0
+San Antonio,2026-12-11,66.0
 San Antonio low,2026-10-23,58.0
 San Antonio low,2026-10-25,65.0
 San Francisco,2026-10-22,63.0
@@ -798,6 +813,7 @@ San Francisco,2026-12-06,56.0
 San Francisco,2026-12-08,61.0
 San Francisco,2026-12-09,59.0
 San Francisco,2026-12-10,55.0
+San Francisco,2026-12-11,56.0
 San Francisco low,2026-10-23,56.0
 San Francisco low,2026-10-24,51.0
 San Francisco low,2026-10-25,51.0
@@ -845,6 +861,7 @@ Seattle,2026-12-07,51.0
 Seattle,2026-12-08,55.0
 Seattle,2026-12-09,55.0
 Seattle,2026-12-10,58.0
+Seattle,2026-12-11,44.0
 Seattle low,2026-10-23,44.0
 Seattle low,2026-10-24,40.0
 Seattle low,2026-10-25,46.0
@@ -890,6 +907,7 @@ Washington DC,2026-12-05,73.0
 Washington DC,2026-12-07,68.0
 Washington DC,2026-12-08,53.0
 Washington DC,2026-12-09,55.0
+Washington DC,2026-12-11,54.0
 Washington DC low,2026-10-23,49.0
 Washington DC low,2026-10-24,42.0
 Washington DC low,2026-10-25,43.0
