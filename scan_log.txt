@@ -28904,3 +28904,241 @@ Weather bot scan  2026-12-14 03:41 UTC   (paper trading only)
   New Orleans    2026-12-14  69-70°       BUY NO  @ 63¢  edge +7¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 1105    Still open: 28
+Total P&L:      $-428.14   on $4389.60 risked  (ROI -9.8%)
+Win rate:       411/1105 = 37%   (model expected 54%)
+
+By city:
+  San Francisco   55 trades   $  +42.92
+  Washington DC   50 trades   $  +21.88
+  New York        53 trades   $  +14.44
+  Las Vegas       52 trades   $   +6.52
+  Philadelphia    53 trades   $   +3.73
+  Houston         43 trades   $   +3.71
+  Las Vegas low    5 trades   $   +2.68
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Oklahoma City   51 trades   $   +0.01
+  Los Angeles low   4 trades   $   -1.66
+  Philadelphia low   5 trades   $   -2.15
+  Atlanta low      5 trades   $   -4.57
+  Denver          47 trades   $   -5.42
+  Seattle         53 trades   $   -7.04
+  San Francisco low   6 trades   $   -7.37
+  Austin          45 trades   $   -7.87
+  Minneapolis low   3 trades   $   -8.07
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  Boston          51 trades   $  -10.84
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  Phoenix         52 trades   $  -16.97
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  Los Angeles     53 trades   $  -17.81
+  Atlanta         47 trades   $  -26.29
+  Chicago         51 trades   $  -34.54
+  Miami           48 trades   $  -35.02
+  Minneapolis     52 trades   $  -43.55
+  Dallas          50 trades   $  -46.74
+  San Antonio     52 trades   $  -52.61
+  New Orleans     44 trades   $  -72.91
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-12-14 10:31 UTC   (paper trading only)
+
+  New York  Mon Dec 14   forecast high 64.1°F  (range 62-68, anchored)
+    bracket          model yes ask  no ask   signal
+    60° or below        0%     8¢    93¢    
+    61-62°             15%    32¢    70¢    
+    63-64°             47%    34¢    67¢    
+    65-66°             30%    27¢    74¢    
+    67-68°              7%     1¢   100¢    
+    69° or above        0%     1¢   100¢    
+
+  Chicago  Mon Dec 14   forecast high 39.9°F  (range 37-44, anchored)
+    bracket          model yes ask  no ask   signal
+    36° or below        2%    21¢    80¢    BUY NO @ 80¢  edge +7¢
+    37-38°             26%    50¢    51¢    BUY NO @ 51¢  edge +10¢
+    39-40°             29%    21¢    80¢    
+    41-42°             35%     4¢    97¢    
+    43-44°              8%     2¢    99¢    
+    45° or above        0%     1¢   100¢    
+
+  Miami  Mon Dec 14   forecast high 81.2°F  (range 79-85, anchored)
+    bracket          model yes ask  no ask   signal
+    82° or below       80%     2¢    99¢    
+    83-84°             15%    35¢    68¢    BUY NO @ 68¢  edge +6¢
+    85-86°              4%    60¢    41¢    
+    87-88°              0%     5¢    96¢    
+    89-90°              0%     1¢   100¢    
+    91° or above        0%     1¢   100¢    
+
+  Austin  Mon Dec 14   forecast high 54.4°F  (range 52-58, anchored)
+    bracket          model yes ask  no ask   signal
+    51° or below        1%     1¢   100¢    
+    52-53°             22%     3¢    98¢    
+    54-55°             60%    54¢    47¢    
+    56-57°             16%    40¢    61¢    BUY NO @ 61¢  edge +10¢
+    58-59°              1%     2¢    99¢    
+    60° or above        0%     1¢   100¢    
+
+  Los Angeles  Mon Dec 14   forecast high 72.0°F  (range 69-77, anchored)
+    bracket          model yes ask  no ask   signal
+    69° or below        9%     3¢    98¢    
+    70-71°             39%    12¢    89¢    BUY YES @ 12¢  edge +12¢
+    72-73°             25%    62¢    39¢    BUY NO @ 39¢  edge +16¢
+    74-75°             22%    25¢    76¢    
+    76-77°              6%     2¢    99¢    
+    78° or above        0%     1¢   100¢    
+
+  Denver  Mon Dec 14   forecast high 36.1°F  (range 33-39, anchored)
+    bracket          model yes ask  no ask   signal
+    33° or below        2%     2¢    99¢    
+    34-35°             29%    27¢    74¢    
+    36-37°             56%    60¢    42¢    
+    38-39°             12%     7¢    94¢    
+    40-41°              0%     1¢   100¢    
+    42° or above        0%     1¢   100¢    
+
+  Philadelphia  Mon Dec 14   forecast high 64.7°F  (range 60-68, anchored)
+    bracket          model yes ask  no ask   signal
+    59° or below        0%     1¢   100¢    
+    60-61°              2%     1¢   100¢    
+    62-63°             22%    16¢    85¢    
+    64-65°             42%    67¢    36¢    BUY NO @ 36¢  edge +8¢
+    66-67°             30%    19¢    84¢    
+    68° or above        4%     1¢   100¢    
+
+  Phoenix  Mon Dec 14   forecast high 63.4°F  (range 61-66, anchored)
+    bracket          model yes ask  no ask   signal
+    60° or below        2%     2¢    99¢    
+    61-62°             27%    35¢    66¢    
+    63-64°             48%    63¢    38¢    
+    65-66°             21%     2¢    99¢    
+    67-68°              1%     1¢   100¢    
+    69° or above        0%     1¢   100¢    
+
+  Houston  Mon Dec 14   forecast high 53.7°F  (range 51-60, anchored)
+    bracket          model yes ask  no ask   signal
+    56° or below       88%    96¢     7¢    
+    57-58°              8%     4¢    97¢    
+    59-60°              4%     1¢   100¢    
+    61-62°              1%     1¢   100¢    
+    63-64°              0%     1¢   100¢    
+    65° or above        0%     1¢   100¢    
+
+  Dallas  Mon Dec 14   forecast high 48.9°F  (range 46-52, anchored)
+    bracket          model yes ask  no ask   signal
+    47° or below       10%     1¢   100¢    
+    48-49°             59%     6¢    95¢    
+    50-51°             30%    56¢    45¢    BUY NO @ 45¢  edge +11¢
+    52-53°              2%    40¢    61¢    BUY NO @ 61¢  edge +17¢
+    54-55°              0%     2¢    99¢    
+    56° or above        0%     1¢   100¢    
+
+  San Antonio  Mon Dec 14   forecast high 55.2°F  (range 53-59, anchored)
+    bracket          model yes ask  no ask   signal
+    53° or below        7%     1¢   100¢    
+    54-55°             55%    27¢    74¢    BUY YES @ 27¢  edge +12¢
+    56-57°             32%    74¢    27¢    BUY NO @ 27¢  edge +19¢
+    58-59°              5%     4¢    97¢    
+    60-61°              0%     1¢   100¢    
+    62° or above        0%     1¢   100¢    
+
+  Minneapolis  Mon Dec 14   forecast high 34.0°F  (range 32-37, anchored)
+    bracket          model yes ask  no ask   signal
+    28° or below        0%     1¢   100¢    
+    29-30°              0%     4¢    97¢    
+    31-32°              8%    24¢    77¢    
+    33-34°             58%    53¢    48¢    
+    35-36°             33%    18¢    83¢    
+    37° or above        1%     2¢    99¢    
+
+  Oklahoma City  Mon Dec 14   forecast high 48.0°F  (range 45-50, anchored)
+    bracket          model yes ask  no ask   signal
+    44° or below        0%     1¢   100¢    
+    45-46°             14%     9¢    93¢    
+    47-48°             51%    67¢    34¢    
+    49-50°             31%    28¢    73¢    
+    51-52°              3%     1¢   100¢    
+    53° or above        0%     1¢   100¢    
+
+  San Francisco  Mon Dec 14   forecast high 62.0°F  (range 60-66, anchored)
+    bracket          model yes ask  no ask   signal
+    58° or below        1%     4¢    97¢    
+    59-60°             25%    33¢    69¢    
+    61-62°             37%    39¢    62¢    
+    63-64°             27%    19¢    82¢    
+    65-66°              9%     2¢    99¢    
+    67° or above        1%     1¢   100¢    
+
+  Washington DC  Mon Dec 14   forecast high 63.8°F  (range 59-67, anchored)
+    bracket          model yes ask  no ask   signal
+    60° or below        6%     4¢    97¢    
+    61-62°             17%    32¢    73¢    
+    63-64°             40%    47¢    58¢    
+    65-66°             30%    15¢    86¢    BUY YES @ 15¢  edge +6¢
+    67-68°              7%     4¢    97¢    
+    69° or above        0%     1¢   100¢    
+
+  Boston  Mon Dec 14   forecast high 63.1°F  (range 60-65, anchored)
+    bracket          model yes ask  no ask   signal
+    58° or below        0%     2¢    99¢    
+    59-60°              4%    19¢    82¢    
+    61-62°             28%    56¢    47¢    BUY NO @ 47¢  edge +10¢
+    63-64°             53%    23¢    80¢    BUY YES @ 23¢  edge +13¢
+    65-66°             15%     3¢    98¢    
+    67° or above        0%     1¢   100¢    
+
+  Seattle  Mon Dec 14   forecast high 51.2°F  (range 49-54, anchored)
+    bracket          model yes ask  no ask   signal
+    49° or below        8%     1¢   100¢    
+    50-51°             53%     4¢    97¢    
+    52-53°             35%    61¢    40¢    BUY NO @ 40¢  edge +11¢
+    54-55°              4%    29¢    72¢    BUY NO @ 72¢  edge +10¢
+    56-57°              0%     2¢    99¢    
+    58° or above        0%     1¢   100¢    
+
+  Las Vegas  Mon Dec 14   forecast high 59.6°F  (range 55-64, anchored)
+    bracket          model yes ask  no ask   signal
+    56° or below        9%     9¢    92¢    
+    57-58°             23%    69¢    32¢    
+    59-60°             31%    24¢    77¢    
+    61-62°             27%     1¢   100¢    
+    63-64°              9%     1¢   100¢    
+    65° or above        1%     1¢   100¢    
+
+  Atlanta  Mon Dec 14   forecast high 66.9°F  (range 63-71, anchored)
+    bracket          model yes ask  no ask   signal
+    63° or below        4%     9¢    92¢    
+    64-65°             22%    38¢    65¢    
+    66-67°             35%    42¢    59¢    
+    68-69°             26%    13¢    89¢    
+    70-71°             11%     1¢   100¢    
+    72° or above        1%     1¢   100¢    
+
+  New Orleans  Mon Dec 14   forecast high 71.1°F  (range 68-75, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        0%     1¢   100¢    
+    65-66°              0%    11¢    93¢    
+    67-68°              6%    37¢    68¢    BUY NO @ 68¢  edge +10¢
+    69-70°             33%    45¢    57¢    
+    71-72°             40%    10¢    92¢    BUY YES @ 10¢  edge +14¢
+    73° or above       21%     1¢   100¢    
+
+============================================================
+2 new paper trade(s) logged to paper_trades.csv:
+  Philadelphia   2026-12-14  64-65°       BUY NO  @ 36¢  edge +8¢
+  Washington DC  2026-12-14  65-66°       BUY YES @ 15¢  edge +6¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
