@@ -34471,3 +34471,246 @@ Weather bot scan  2026-12-23 18:55 UTC   (paper trading only)
   New Orleans    2026-12-24  50-51°       BUY NO  @ 56¢  edge +18¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 1278    Still open: 26
+Total P&L:      $-585.13   on $5013.90 risked  (ROI -11.7%)
+Win rate:       460/1278 = 36%   (model expected 53%)
+
+By city:
+  San Francisco   65 trades   $  +35.03
+  Philadelphia    63 trades   $  +10.53
+  Washington DC   60 trades   $   +8.43
+  Austin          51 trades   $   +8.11
+  Houston         52 trades   $   +6.11
+  Las Vegas low    5 trades   $   +2.68
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Las Vegas       61 trades   $   -0.60
+  Los Angeles low   4 trades   $   -1.66
+  Philadelphia low   5 trades   $   -2.15
+  Atlanta low      5 trades   $   -4.57
+  San Francisco low   6 trades   $   -7.37
+  Minneapolis low   3 trades   $   -8.07
+  Oklahoma City   59 trades   $   -8.90
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  New York        62 trades   $  -15.04
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  Phoenix         60 trades   $  -18.40
+  Los Angeles     61 trades   $  -21.81
+  Seattle         63 trades   $  -23.16
+  Atlanta         56 trades   $  -26.02
+  Denver          57 trades   $  -26.17
+  Miami           56 trades   $  -31.96
+  Boston          61 trades   $  -34.99
+  Chicago         60 trades   $  -44.39
+  Minneapolis     60 trades   $  -54.84
+  San Antonio     57 trades   $  -55.91
+  Dallas          58 trades   $  -56.78
+  New Orleans     53 trades   $  -90.63
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-12-24 03:01 UTC   (paper trading only)
+
+  New York  Thu Dec 24   forecast high 63.9°F  (range 61-68, anchored)
+    bracket          model yes ask  no ask   signal
+    61° or below        5%     3¢    98¢    
+    62-63°             35%    44¢    58¢    
+    64-65°             47%    46¢    55¢    
+    66-67°             12%     8¢    93¢    
+    68-69°              1%     1¢   100¢    
+    70° or above        0%     1¢   100¢    
+
+  Chicago  Thu Dec 24   forecast high 29.5°F  (range 26-33, anchored)
+    bracket          model yes ask  no ask   signal
+    29° or below       51%    84¢    17¢    BUY NO @ 17¢  edge +15¢
+    30-31°             36%    13¢    89¢    BUY YES @ 13¢  edge +10¢
+    32-33°             12%     2¢    99¢    
+    34-35°              1%     1¢   100¢    
+    36-37°              0%     1¢   100¢    
+    38° or above        0%     1¢   100¢    
+
+  Miami  Thu Dec 24   forecast high 82.2°F  (range 81-85, anchored)
+    bracket          model yes ask  no ask   signal
+    80° or below        7%     1¢   100¢    
+    81-82°             57%     1¢   100¢    
+    83-84°             31%     7¢    94¢    BUY YES @ 7¢  edge +11¢
+    85-86°              5%    70¢    31¢    
+    87-88°              0%    21¢    80¢    BUY NO @ 80¢  edge +8¢
+    89° or above        0%     2¢    99¢    
+
+  Austin  Thu Dec 24   forecast high 56.0°F  (range 50-60, anchored)
+    bracket          model yes ask  no ask   signal
+    53° or below       16%    11¢    90¢    
+    54-55°             21%    42¢    60¢    BUY NO @ 60¢  edge +7¢
+    56-57°             34%    41¢    60¢    
+    58-59°             25%     6¢    96¢    BUY YES @ 6¢  edge +9¢
+    60-61°              3%     1¢   100¢    
+    62° or above        0%     1¢   100¢    
+
+  Los Angeles  Thu Dec 24   forecast high 66.6°F  (range 63-69, anchored)
+    bracket          model yes ask  no ask   signal
+    63° or below        7%     5¢    96¢    
+    64-65°             19%    56¢    45¢    BUY NO @ 45¢  edge +16¢
+    66-67°             38%    36¢    65¢    
+    68-69°             33%     6¢    95¢    BUY YES @ 6¢  edge +13¢
+    70-71°              2%     1¢   100¢    
+    72° or above        0%     1¢   100¢    
+
+  Denver  Thu Dec 24   forecast high 42.2°F  (range 38-48, anchored)
+    bracket          model yes ask  no ask   signal
+    39° or below       15%     2¢    99¢    
+    40-41°             25%    12¢    91¢    
+    42-43°             27%    36¢    68¢    
+    44-45°             21%    38¢    64¢    
+    46-47°             10%    18¢    83¢    
+    48° or above        1%     1¢   100¢    
+
+  Philadelphia  Thu Dec 24   forecast high 67.6°F  (range 63-71, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        3%     2¢    99¢    
+    65-66°             23%    43¢    61¢    
+    67-68°             44%    49¢    53¢    
+    69-70°             25%     6¢    95¢    BUY YES @ 6¢  edge +9¢
+    71-72°              4%     1¢   100¢    
+    73° or above        0%     1¢   100¢    
+
+  Phoenix  Thu Dec 24   forecast high 57.9°F  (range 55-60, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below        1%     2¢    99¢    
+    55-56°             15%    65¢    36¢    
+    57-58°             50%    36¢    65¢    
+    59-60°             33%     3¢    98¢    
+    61-62°              1%     1¢   100¢    
+    63° or above        0%     1¢   100¢    
+
+  Houston  Thu Dec 24   forecast high 51.2°F  (range 47-56, anchored)
+    bracket          model yes ask  no ask   signal
+    48° or below        5%     1¢   100¢    
+    49-50°             35%     2¢    99¢    
+    51-52°             36%    68¢    33¢    BUY NO @ 33¢  edge +14¢
+    53-54°             17%    31¢    74¢    
+    55-56°              6%     2¢    99¢    
+    57° or above        1%     1¢   100¢    
+
+  Dallas  Thu Dec 24   forecast high 45.8°F  (range 43-49, anchored)
+    bracket          model yes ask  no ask   signal
+    46° or below       67%    59¢    45¢    
+    47-48°             29%    40¢    63¢    
+    49-50°              3%     7¢    94¢    
+    51-52°              0%     1¢   100¢    
+    53-54°              0%     1¢   100¢    
+    55° or above        0%     1¢   100¢    
+
+  San Antonio  Thu Dec 24   forecast high 55.8°F  (range 51-59, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below       22%     2¢    99¢    
+    55-56°             44%    32¢    69¢    
+    57-58°             31%    64¢    37¢    BUY NO @ 37¢  edge +14¢
+    59-60°              4%     5¢    96¢    
+    61-62°              0%     1¢   100¢    
+    63° or above        0%     1¢   100¢    
+
+  Minneapolis  Thu Dec 24   forecast high 16.8°F  (range 14-19, anchored)
+    bracket          model yes ask  no ask   signal
+    16° or below       42%    68¢    36¢    BUY NO @ 36¢  edge +8¢
+    17-18°             51%    31¢    70¢    BUY YES @ 31¢  edge +8¢
+    19-20°              8%     7¢    95¢    
+    21-22°              0%     1¢   100¢    
+    23-24°              0%     1¢   100¢    
+    25° or above        0%     1¢   100¢    
+
+  Oklahoma City  Thu Dec 24   forecast high 42.3°F  (range 40-45, anchored)
+    bracket          model yes ask  no ask   signal
+    41° or below       26%    44¢    57¢    BUY NO @ 57¢  edge +6¢
+    42-43°             57%    54¢    48¢    
+    44-45°             16%     8¢    94¢    
+    46-47°              0%     1¢   100¢    
+    48-49°              0%     1¢   100¢    
+    50° or above        0%     1¢   100¢    
+
+  San Francisco  Thu Dec 24   forecast high 57.5°F  (range 55-61, anchored)
+    bracket          model yes ask  no ask   signal
+    55° or below        7%     2¢    99¢    
+    56-57°             42%    38¢    67¢    
+    58-59°             43%    56¢    49¢    
+    60-61°              8%     9¢    93¢    
+    62-63°              0%     1¢   100¢    
+    64° or above        0%     1¢   100¢    
+
+  Washington DC  Thu Dec 24   forecast high 68.5°F  (range 64-72, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below        6%     2¢    99¢    
+    66-67°             25%    29¢    72¢    
+    68-69°             39%    60¢    42¢    BUY NO @ 42¢  edge +7¢
+    70-71°             24%    15¢    86¢    
+    72-73°              5%     2¢    99¢    
+    74° or above        0%     1¢   100¢    
+
+  Boston  Thu Dec 24   forecast high 61.0°F  (range 57-65, anchored)
+    bracket          model yes ask  no ask   signal
+    59° or below       24%     1¢   100¢    
+    60-61°             37%    10¢    91¢    BUY YES @ 10¢  edge +13¢
+    62-63°             29%    40¢    61¢    
+    64-65°              9%    37¢    65¢    BUY NO @ 65¢  edge +11¢
+    66-67°              1%     9¢    94¢    
+    68° or above        0%     1¢   100¢    
+
+  Seattle  Thu Dec 24   forecast high 46.0°F  (range 42-50, anchored)
+    bracket          model yes ask  no ask   signal
+    43° or below       10%     2¢    99¢    
+    44-45°             30%    18¢    85¢    
+    46-47°             37%    51¢    50¢    
+    48-49°             19%    29¢    74¢    
+    50-51°              3%     8¢    94¢    
+    52° or above        0%     1¢   100¢    
+
+  Las Vegas  Thu Dec 24   forecast high 49.8°F  (range 47-52, anchored)
+    bracket          model yes ask  no ask   signal
+    45° or below        0%    24¢    78¢    BUY NO @ 78¢  edge +9¢
+    46-47°             11%    65¢    40¢    
+    48-49°             26%    17¢    85¢    
+    50-51°             47%     2¢    99¢    
+    52-53°             16%     1¢   100¢    
+    54° or above        0%     1¢   100¢    
+
+  Atlanta  Thu Dec 24   forecast high 64.2°F  (range 57-68, anchored)
+    bracket          model yes ask  no ask   signal
+    62° or below       23%    11¢    90¢    
+    63-64°             27%    80¢    21¢    
+    65-66°             31%     7¢    96¢    BUY YES @ 7¢  edge +11¢
+    67-68°             18%     2¢    99¢    
+    69-70°              1%     1¢   100¢    
+    71° or above        0%     1¢   100¢    
+
+  New Orleans  Thu Dec 24   forecast high 48.1°F  (range 44-51, anchored)
+    bracket          model yes ask  no ask   signal
+    45° or below        7%     1¢   100¢    
+    46-47°             25%     2¢    99¢    
+    48-49°             52%    18¢    83¢    BUY YES @ 18¢  edge +16¢
+    50-51°             16%    66¢    35¢    
+    52-53°              1%    17¢    86¢    
+    54° or above        0%     1¢   100¢    
+
+============================================================
+7 new paper trade(s) logged to paper_trades.csv:
+  Miami          2026-12-24  83-84°       BUY YES @ 7¢  edge +11¢
+  Philadelphia   2026-12-24  69-70°       BUY YES @ 6¢  edge +9¢
+  San Antonio    2026-12-24  57-58°       BUY NO  @ 37¢  edge +14¢
+  Minneapolis    2026-12-24  16° or below BUY NO  @ 36¢  edge +8¢
+  Oklahoma City  2026-12-24  41° or below BUY NO  @ 57¢  edge +6¢
+  Washington DC  2026-12-24  68-69°       BUY NO  @ 42¢  edge +7¢
+  Atlanta        2026-12-24  65-66°       BUY YES @ 7¢  edge +11¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
