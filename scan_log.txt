@@ -37209,3 +37209,243 @@ Weather bot scan  2026-12-28 22:17 UTC   (paper trading only)
   New Orleans    2026-12-29  62-63°       BUY NO  @ 75¢  edge +10¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 1359    Still open: 31
+Total P&L:      $-670.11   on $5318.00 risked  (ROI -12.6%)
+Win rate:       483/1359 = 36%   (model expected 53%)
+
+By city:
+  San Francisco   69 trades   $  +35.62
+  Philadelphia    67 trades   $  +13.25
+  Las Vegas low    5 trades   $   +2.68
+  Austin          56 trades   $   +0.87
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Phoenix         65 trades   $   -1.53
+  Los Angeles low   4 trades   $   -1.66
+  Houston         56 trades   $   -1.69
+  Philadelphia low   5 trades   $   -2.15
+  Washington DC   63 trades   $   -2.32
+  Atlanta low      5 trades   $   -4.57
+  Oklahoma City   61 trades   $   -5.32
+  San Francisco low   6 trades   $   -7.37
+  Minneapolis low   3 trades   $   -8.07
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  Las Vegas       65 trades   $  -16.00
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  New York        65 trades   $  -17.44
+  Atlanta         60 trades   $  -28.99
+  Los Angeles     65 trades   $  -29.14
+  Miami           60 trades   $  -34.89
+  Seattle         67 trades   $  -37.07
+  Denver          61 trades   $  -37.98
+  Boston          64 trades   $  -38.17
+  Dallas          62 trades   $  -41.01
+  Chicago         65 trades   $  -45.84
+  San Antonio     62 trades   $  -56.62
+  Minneapolis     65 trades   $  -77.30
+  New Orleans     58 trades   $ -104.80
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-12-29 04:34 UTC   (paper trading only)
+
+  New York  Tue Dec 29   forecast high 44.0°F  (range 41-48, anchored)
+    bracket          model yes ask  no ask   signal
+    45° or below       87%    40¢    61¢    
+    46-47°             11%    52¢    49¢    BUY NO @ 49¢  edge +18¢
+    48-49°              2%     6¢    95¢    
+    50-51°              0%     2¢    99¢    
+    52-53°              0%     1¢   100¢    
+    54° or above        0%     1¢   100¢    
+
+  Chicago  Tue Dec 29   forecast high 41.9°F  (range 40-44, anchored)
+    bracket          model yes ask  no ask   signal
+    39° or below        2%     1¢   100¢    
+    40-41°             34%    10¢    92¢    BUY YES @ 10¢  edge +11¢
+    42-43°             55%    73¢    30¢    
+    44-45°              9%    20¢    81¢    
+    46-47°              0%     1¢   100¢    
+    48° or above        0%     1¢   100¢    
+
+  Miami  Tue Dec 29   forecast high 66.3°F  (range 62-72, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below       36%    36¢    65¢    
+    66-67°             39%    49¢    54¢    
+    68-69°             20%    13¢    88¢    
+    70-71°              4%     5¢    96¢    
+    72-73°              1%     2¢    99¢    
+    74° or above        0%     1¢   100¢    
+
+  Austin  Tue Dec 29   forecast high 59.8°F  (range 57-63, anchored)
+    bracket          model yes ask  no ask   signal
+    57° or below        6%     2¢    99¢    
+    58-59°             37%    29¢    72¢    
+    60-61°             45%    60¢    42¢    
+    62-63°             11%    12¢    89¢    
+    64-65°              1%     1¢   100¢    
+    66° or above        0%     1¢   100¢    
+
+  Los Angeles  Tue Dec 29   forecast high 63.2°F  (range 60-65, anchored)
+    bracket          model yes ask  no ask   signal
+    61° or below        9%     6¢    96¢    
+    62-63°             47%    65¢    36¢    BUY NO @ 36¢  edge +7¢
+    64-65°             41%    23¢    81¢    BUY YES @ 23¢  edge +7¢
+    66-67°              3%     4¢    97¢    
+    68-69°              0%     1¢   100¢    
+    70° or above        0%     1¢   100¢    
+
+  Denver  Tue Dec 29   forecast high 45.2°F  (range 39-50, anchored)
+    bracket          model yes ask  no ask   signal
+    41° or below        5%     7¢    94¢    
+    42-43°             14%    24¢    77¢    
+    44-45°             36%    49¢    56¢    
+    46-47°             31%    23¢    78¢    
+    48-49°             13%     3¢    98¢    
+    50° or above        2%     1¢   100¢    
+
+  Philadelphia  Tue Dec 29   forecast high 47.6°F  (range 44-54, anchored)
+    bracket          model yes ask  no ask   signal
+    45° or below        5%     2¢    99¢    
+    46-47°             42%    28¢    73¢    
+    48-49°             44%    61¢    40¢    
+    50-51°              7%    13¢    88¢    
+    52-53°              1%     1¢   100¢    
+    54° or above        1%     1¢   100¢    
+
+  Phoenix  Tue Dec 29   forecast high 68.0°F  (range 65-72, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        2%     1¢   100¢    
+    65-66°             17%     9¢    93¢    
+    67-68°             40%    70¢    31¢    BUY NO @ 31¢  edge +13¢
+    69-70°             37%    25¢    76¢    
+    71-72°              4%     2¢    99¢    
+    73° or above        0%     1¢   100¢    
+
+  Houston  Tue Dec 29   forecast high 61.1°F  (range 59-66, anchored)
+    bracket          model yes ask  no ask   signal
+    58° or below        4%     1¢   100¢    
+    59-60°             36%    12¢    91¢    BUY YES @ 12¢  edge +11¢
+    61-62°             37%    74¢    30¢    BUY NO @ 30¢  edge +14¢
+    63-64°             19%    19¢    82¢    
+    65-66°              4%     1¢   100¢    
+    67° or above        0%     1¢   100¢    
+
+  Dallas  Tue Dec 29   forecast high 57.2°F  (range 54-60, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below        3%     1¢   100¢    
+    55-56°             25%     9¢    92¢    BUY YES @ 9¢  edge +7¢
+    57-58°             57%    68¢    34¢    
+    59-60°             13%    27¢    77¢    
+    61-62°              1%     3¢    98¢    
+    63° or above        0%     1¢   100¢    
+
+  San Antonio  Tue Dec 29   forecast high 60.2°F  (range 57-64, anchored)
+    bracket          model yes ask  no ask   signal
+    58° or below       13%     2¢    99¢    
+    59-60°             47%    61¢    44¢    
+    61-62°             31%    40¢    68¢    
+    63-64°              9%     4¢    97¢    
+    65-66°              1%     1¢   100¢    
+    67° or above        0%     1¢   100¢    
+
+  Minneapolis  Tue Dec 29   forecast high 34.5°F  (range 30-38, anchored)
+    bracket          model yes ask  no ask   signal
+    31° or below        3%     3¢    98¢    
+    32-33°             20%    26¢    75¢    
+    34-35°             50%    71¢    36¢    
+    36-37°             25%     8¢    93¢    BUY YES @ 8¢  edge +8¢
+    38-39°              2%     1¢   100¢    
+    40° or above        0%     1¢   100¢    
+
+  Oklahoma City  Tue Dec 29   forecast high 55.7°F  (range 50-58, anchored)
+    bracket          model yes ask  no ask   signal
+    52° or below        4%     2¢    99¢    
+    53-54°             16%    16¢    88¢    
+    55-56°             48%    65¢    36¢    BUY NO @ 36¢  edge +6¢
+    57-58°             30%    18¢    84¢    
+    59-60°              2%     1¢   100¢    
+    61° or above        0%     1¢   100¢    
+
+  San Francisco  Tue Dec 29   forecast high 57.0°F  (range 54-61, anchored)
+    bracket          model yes ask  no ask   signal
+    55° or below       21%     2¢    99¢    
+    56-57°             43%    21¢    81¢    BUY YES @ 21¢  edge +9¢
+    58-59°             27%    56¢    47¢    BUY NO @ 47¢  edge +10¢
+    60-61°              8%    21¢    80¢    
+    62-63°              0%     3¢    98¢    
+    64° or above        0%     1¢   100¢    
+
+  Washington DC  Tue Dec 29   forecast high 48.3°F  (range 45-51, anchored)
+    bracket          model yes ask  no ask   signal
+    46° or below       12%     1¢   100¢    
+    47-48°             42%    20¢    84¢    BUY YES @ 20¢  edge +9¢
+    49-50°             40%    62¢    39¢    BUY NO @ 39¢  edge +9¢
+    51-52°              6%    25¢    79¢    
+    53-54°              0%     1¢   100¢    
+    55° or above        0%     1¢   100¢    
+
+  Boston  Tue Dec 29   forecast high 50.7°F  (range 47-54, anchored)
+    bracket          model yes ask  no ask   signal
+    49° or below       22%    13¢    91¢    
+    50-51°             47%    85¢    20¢    BUY NO @ 20¢  edge +14¢
+    52-53°             28%     5¢    96¢    BUY YES @ 5¢  edge +11¢
+    54-55°              3%     1¢   100¢    
+    56-57°              0%     1¢   100¢    
+    58° or above        0%     1¢   100¢    
+
+  Seattle  Tue Dec 29   forecast high 49.5°F  (range 46-53, anchored)
+    bracket          model yes ask  no ask   signal
+    46° or below        8%     1¢   100¢    
+    47-48°             25%     2¢    99¢    
+    49-50°             31%    26¢    75¢    
+    51-52°             27%    53¢    48¢    BUY NO @ 48¢  edge +11¢
+    53-54°              8%    19¢    82¢    
+    55° or above        0%     2¢    99¢    
+
+  Las Vegas  Tue Dec 29   forecast high 58.6°F  (range 52-62, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below       13%     1¢   100¢    
+    55-56°             11%     2¢    99¢    
+    57-58°             10%    16¢    85¢    
+    59-60°             38%    60¢    42¢    BUY NO @ 42¢  edge +8¢
+    61-62°             26%    21¢    81¢    
+    63° or above        2%     1¢   100¢    
+
+  Atlanta  Tue Dec 29   forecast high 43.0°F  (range 39-45, anchored)
+    bracket          model yes ask  no ask   signal
+    46° or below      100%    13¢    90¢    
+    47-48°              0%    53¢    48¢    
+    49-50°              0%    38¢    65¢    BUY NO @ 65¢  edge +15¢
+    51-52°              0%     4¢    97¢    
+    53-54°              0%     1¢   100¢    
+    55° or above        0%     1¢   100¢    
+
+  New Orleans  Tue Dec 29   forecast high 59.2°F  (range 55-62, anchored)
+    bracket          model yes ask  no ask   signal
+    55° or below        1%     1¢   100¢    
+    56-57°             11%     1¢   100¢    
+    58-59°             47%     8¢    93¢    BUY YES @ 8¢  edge +18¢
+    60-61°             37%    60¢    41¢    BUY NO @ 41¢  edge +9¢
+    62-63°              4%    35¢    71¢    BUY NO @ 71¢  edge +9¢
+    64° or above        0%     1¢   100¢    
+
+============================================================
+4 new paper trade(s) logged to paper_trades.csv:
+  New York       2026-12-29  46-47°       BUY NO  @ 49¢  edge +18¢
+  Minneapolis    2026-12-29  36-37°       BUY YES @ 8¢  edge +8¢
+  San Francisco  2026-12-29  58-59°       BUY NO  @ 47¢  edge +10¢
+  Las Vegas      2026-12-29  59-60°       BUY NO  @ 42¢  edge +8¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
