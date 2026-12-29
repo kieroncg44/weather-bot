@@ -37449,3 +37449,271 @@ Weather bot scan  2026-12-29 04:34 UTC   (paper trading only)
   Las Vegas      2026-12-29  59-60°       BUY NO  @ 42¢  edge +8¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 1375    Still open: 19
+Total P&L:      $-685.89   on $5381.50 risked  (ROI -12.7%)
+Win rate:       488/1375 = 35%   (model expected 53%)
+
+By city:
+  San Francisco   70 trades   $  +35.08
+  Philadelphia    67 trades   $  +13.25
+  Las Vegas low    5 trades   $   +2.68
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Los Angeles low   4 trades   $   -1.66
+  Philadelphia low   5 trades   $   -2.15
+  Washington DC   63 trades   $   -2.32
+  Austin          57 trades   $   -3.61
+  Atlanta low      5 trades   $   -4.57
+  Houston         57 trades   $   -5.86
+  Oklahoma City   62 trades   $   -6.81
+  Phoenix         66 trades   $   -7.21
+  San Francisco low   6 trades   $   -7.37
+  Minneapolis low   3 trades   $   -8.07
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  New York        65 trades   $  -17.44
+  Las Vegas       66 trades   $  -21.58
+  Atlanta         61 trades   $  -25.75
+  Miami           61 trades   $  -30.07
+  Los Angeles     66 trades   $  -30.52
+  Dallas          63 trades   $  -33.13
+  Seattle         68 trades   $  -37.61
+  Boston          65 trades   $  -43.95
+  Denver          62 trades   $  -44.15
+  Chicago         65 trades   $  -45.84
+  San Antonio     63 trades   $  -50.69
+  Minneapolis     66 trades   $  -74.06
+  New Orleans     59 trades   $ -109.88
+
+Forecast error (actual minus our forecast, °F):
+  Atlanta        avg -0.3 over 1 day(s)
+  Austin         avg +0.8 over 1 day(s)
+  Boston         avg +0.0 over 1 day(s)
+  Dallas         avg +2.8 over 1 day(s)
+  Denver         avg +1.8 over 1 day(s)
+  Houston        avg -1.4 over 1 day(s)
+  Las Vegas      avg -4.8 over 1 day(s)
+  Los Angeles    avg +0.7 over 1 day(s)
+  Miami          avg -1.8 over 1 day(s)
+  Minneapolis    avg +1.1 over 1 day(s)
+  New Orleans    avg +1.2 over 1 day(s)
+  Oklahoma City  avg -0.1 over 1 day(s)
+  Phoenix        avg -2.2 over 1 day(s)
+  San Antonio    avg +3.2 over 1 day(s)
+  San Francisco  avg -4.7 over 1 day(s)
+  Seattle        avg +6.6 over 1 day(s)
+Once a city has 10+ days, put its average into BIAS_F in config.py.
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-12-29 19:51 UTC   (paper trading only)
+
+  New York  Wed Dec 30   forecast high 41.2°F  (range 38-45, anchored)
+    bracket          model yes ask  no ask   signal
+    39° or below       19%     1¢   100¢    
+    40-41°             36%     7¢    94¢    BUY YES @ 7¢  edge +14¢
+    42-43°             33%    47¢    54¢    
+    44-45°             11%    45¢    58¢    BUY NO @ 58¢  edge +13¢
+    46-47°              0%     3¢    98¢    
+    48° or above        0%     1¢   100¢    
+
+  Chicago  Wed Dec 30   forecast high 43.4°F  (range 42-45, anchored)
+    bracket          model yes ask  no ask   signal
+    40° or below        0%     3¢    98¢    
+    41-42°             18%    19¢    85¢    
+    43-44°             66%    61¢    45¢    
+    45-46°             15%    25¢    80¢    
+    47-48°              0%     2¢    99¢    
+    49° or above        0%     1¢   100¢    
+
+  Miami  Wed Dec 30   forecast high 68.7°F  (range 62-74, anchored)
+    bracket          model yes ask  no ask   signal
+    66° or below       17%    50¢    51¢    BUY NO @ 51¢  edge +14¢
+    67-68°             28%    27¢    76¢    
+    69-70°             30%    16¢    88¢    
+    71-72°             19%     9¢    92¢    
+    73-74°              5%     1¢   100¢    
+    75° or above        0%     1¢   100¢    
+
+  Austin  Wed Dec 30   forecast high 66.8°F  (range 63-70, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below        6%     1¢   100¢    
+    65-66°             38%    13¢    88¢    BUY YES @ 13¢  edge +11¢
+    67-68°             45%    63¢    38¢    BUY NO @ 38¢  edge +7¢
+    69-70°             11%    23¢    80¢    
+    71-72°              0%     2¢    99¢    
+    73° or above        0%     1¢   100¢    
+
+  Los Angeles  Wed Dec 30   forecast high 63.5°F  (range 59-68, anchored)
+    bracket          model yes ask  no ask   signal
+    62° or below       30%    20¢    84¢    
+    63-64°             36%    60¢    45¢    BUY NO @ 45¢  edge +6¢
+    65-66°             28%    24¢    79¢    
+    67-68°              5%     2¢    99¢    
+    69-70°              0%     1¢   100¢    
+    71° or above        0%     1¢   100¢    
+
+  Denver  Wed Dec 30   forecast high 55.1°F  (range 51-60, anchored)
+    bracket          model yes ask  no ask   signal
+    50° or below        1%     1¢   100¢    
+    51-52°             14%     2¢    99¢    
+    53-54°             26%    19¢    83¢    
+    55-56°             31%    43¢    62¢    
+    57-58°             21%    31¢    70¢    
+    59° or above        7%     6¢    95¢    
+
+  Philadelphia  Wed Dec 30   forecast high 43.1°F  (range 40-46, anchored)
+    bracket          model yes ask  no ask   signal
+    40° or below        4%     1¢   100¢    
+    41-42°             31%     2¢    99¢    
+    43-44°             47%    20¢    84¢    BUY YES @ 20¢  edge +12¢
+    45-46°             17%    69¢    32¢    
+    47-48°              1%    14¢    87¢    
+    49° or above        0%     1¢   100¢    
+
+  Phoenix  Wed Dec 30   forecast high 65.6°F  (range 62-69, anchored)
+    bracket          model yes ask  no ask   signal
+    66° or below       68%     2¢    99¢    
+    67-68°             30%    30¢    76¢    
+    69-70°              2%    60¢    49¢    
+    71-72°              0%    15¢    90¢    
+    73-74°              0%     1¢   100¢    
+    75° or above        0%     1¢   100¢    
+
+  Houston  Wed Dec 30   forecast high 64.2°F  (range 60-68, anchored)
+    bracket          model yes ask  no ask   signal
+    62° or below       11%     5¢    96¢    
+    63-64°             45%    52¢    50¢    
+    65-66°             36%    48¢    55¢    
+    67-68°              7%     3¢    98¢    
+    69-70°              0%     1¢   100¢    
+    71° or above        0%     1¢   100¢    
+
+  Dallas  Wed Dec 30   forecast high 61.0°F  (range 55-64, anchored)
+    bracket          model yes ask  no ask   signal
+    58° or below        3%     1¢   100¢    
+    59-60°             33%     2¢    99¢    
+    61-62°             49%    40¢    62¢    
+    63-64°             14%    56¢    45¢    BUY NO @ 45¢  edge +18¢
+    65-66°              1%     5¢    96¢    
+    67° or above        0%     1¢   100¢    
+
+  San Antonio  Wed Dec 30   forecast high 66.9°F  (range 64-71, anchored)
+    bracket          model yes ask  no ask   signal
+    63° or below        2%     1¢   100¢    
+    64-65°             26%     3¢    98¢    
+    66-67°             32%    56¢    53¢    
+    68-69°             30%    51¢    58¢    
+    70-71°             10%     3¢    98¢    
+    72° or above        0%     1¢   100¢    
+
+  Minneapolis  Wed Dec 30   forecast high 32.4°F  (range 30-35, anchored)
+    bracket          model yes ask  no ask   signal
+    31° or below       24%     1¢   100¢    
+    32-33°             58%    17¢    86¢    BUY YES @ 17¢  edge +19¢
+    34-35°             18%    52¢    49¢    BUY NO @ 49¢  edge +15¢
+    36-37°              1%    32¢    75¢    BUY NO @ 75¢  edge +9¢
+    38-39°              0%     3¢    98¢    
+    40° or above        0%     1¢   100¢    
+
+  Oklahoma City  Wed Dec 30   forecast high 57.6°F  (range 53-60, anchored)
+    bracket          model yes ask  no ask   signal
+    53° or below        1%     1¢   100¢    
+    54-55°              5%     2¢    99¢    
+    56-57°             41%    34¢    70¢    
+    58-59°             43%    66¢    41¢    
+    60-61°              9%     5¢    96¢    
+    62° or above        0%     1¢   100¢    
+
+  San Francisco  Wed Dec 30   forecast high 55.5°F  (range 52-59, anchored)
+    bracket          model yes ask  no ask   signal
+    55° or below       51%     1¢   100¢    
+    56-57°             34%     3¢    98¢    
+    58-59°             14%    33¢    70¢    
+    60-61°              1%    54¢    49¢    
+    62-63°              0%    16¢    88¢    
+    64° or above        0%     1¢   100¢    
+
+  Washington DC  Wed Dec 30   forecast high 45.7°F  (range 42-48, anchored)
+    bracket          model yes ask  no ask   signal
+    43° or below        5%     1¢   100¢    
+    44-45°             38%     2¢    99¢    
+    46-47°             51%    20¢    85¢    BUY YES @ 20¢  edge +13¢
+    48-49°              6%    66¢    35¢    
+    50-51°              0%    23¢    83¢    
+    52° or above        0%     1¢   100¢    
+
+  Boston  Wed Dec 30   forecast high 37.1°F  (range 33-42, anchored)
+    bracket          model yes ask  no ask   signal
+    36° or below       36%     3¢    98¢    
+    37-38°             45%    43¢    58¢    
+    39-40°             17%    50¢    54¢    BUY NO @ 54¢  edge +12¢
+    41-42°              2%     5¢    96¢    
+    43-44°              0%     1¢   100¢    
+    45° or above        0%     1¢   100¢    
+
+  Seattle  Wed Dec 30   forecast high 45.9°F  (range 41-52, anchored)
+    bracket          model yes ask  no ask   signal
+    44° or below       25%     5¢    96¢    BUY YES @ 5¢  edge +10¢
+    45-46°             37%    29¢    79¢    
+    47-48°             27%    54¢    47¢    BUY NO @ 47¢  edge +11¢
+    49-50°              7%    22¢    83¢    
+    51-52°              3%     2¢    99¢    
+    53° or above        0%     1¢   100¢    
+
+  Las Vegas  Wed Dec 30   forecast high 64.9°F  (range 60-70, anchored)
+    bracket          model yes ask  no ask   signal
+    59° or below        1%     2¢    99¢    
+    60-61°             10%    21¢    83¢    
+    62-63°             19%    57¢    52¢    BUY NO @ 52¢  edge +10¢
+    64-65°             23%    26¢    78¢    
+    66-67°             35%     3¢    98¢    
+    68° or above       12%     1¢   100¢    
+
+  Atlanta  Wed Dec 30   forecast high 47.9°F  (range 45-50, anchored)
+    bracket          model yes ask  no ask   signal
+    47° or below       35%     1¢   100¢    
+    48-49°             54%     9¢    92¢    
+    50-51°             11%    52¢    57¢    BUY NO @ 57¢  edge +12¢
+    52-53°              0%    44¢    65¢    BUY NO @ 65¢  edge +14¢
+    54-55°              0%     3¢    98¢    
+    56° or above        0%     1¢   100¢    
+
+  New Orleans  Wed Dec 30   forecast high 57.2°F  (range 53-61, anchored)
+    bracket          model yes ask  no ask   signal
+    55° or below       25%     2¢    99¢    
+    56-57°             33%    23¢    78¢    
+    58-59°             23%    62¢    42¢    BUY NO @ 42¢  edge +14¢
+    60-61°             16%    21¢    87¢    
+    62-63°              2%     2¢    99¢    
+    64° or above        0%     1¢   100¢    
+
+============================================================
+13 new paper trade(s) logged to paper_trades.csv:
+  New York       2026-12-30  40-41°       BUY YES @ 7¢  edge +14¢
+  Miami          2026-12-30  66° or below BUY NO  @ 51¢  edge +14¢
+  Austin         2026-12-30  65-66°       BUY YES @ 13¢  edge +11¢
+  Los Angeles    2026-12-30  63-64°       BUY NO  @ 45¢  edge +6¢
+  Philadelphia   2026-12-30  43-44°       BUY YES @ 20¢  edge +12¢
+  Dallas         2026-12-30  63-64°       BUY NO  @ 45¢  edge +18¢
+  Minneapolis    2026-12-30  32-33°       BUY YES @ 17¢  edge +19¢
+  Washington DC  2026-12-30  46-47°       BUY YES @ 20¢  edge +13¢
+  Boston         2026-12-30  39-40°       BUY NO  @ 54¢  edge +12¢
+  Seattle        2026-12-30  47-48°       BUY NO  @ 47¢  edge +11¢
+  Las Vegas      2026-12-30  62-63°       BUY NO  @ 52¢  edge +10¢
+  Atlanta        2026-12-30  52-53°       BUY NO  @ 65¢  edge +14¢
+  New Orleans    2026-12-30  58-59°       BUY NO  @ 42¢  edge +14¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
