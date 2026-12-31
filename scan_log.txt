@@ -38469,3 +38469,272 @@ Weather bot scan  2026-12-31 03:27 UTC   (paper trading only)
   Boston         2026-12-31  40-41°       BUY NO  @ 46¢  edge +10¢
 Run  python3 report.py  after markets settle to see results.
 Dashboard updated: open dashboard.html
+
+PAPER TRADING SCORECARD
+============================================================
+Settled trades: 1409    Still open: 15
+Total P&L:      $-694.82   on $5495.80 risked  (ROI -12.6%)
+Win rate:       499/1409 = 35%   (model expected 53%)
+
+By city:
+  San Francisco   71 trades   $  +30.20
+  Philadelphia    69 trades   $   +8.91
+  Las Vegas low    5 trades   $   +2.68
+  New Orleans low   3 trades   $   +0.78
+  Seattle low      4 trades   $   +0.68
+  San Antonio low   4 trades   $   +0.44
+  Oklahoma City low   4 trades   $   +0.43
+  Austin          59 trades   $   +0.23
+  Los Angeles low   4 trades   $   -1.66
+  Philadelphia low   5 trades   $   -2.15
+  Oklahoma City   64 trades   $   -3.73
+  Atlanta low      5 trades   $   -4.57
+  Washington DC   65 trades   $   -5.72
+  Houston         58 trades   $   -6.50
+  San Francisco low   6 trades   $   -7.37
+  Phoenix         67 trades   $   -7.96
+  Minneapolis low   3 trades   $   -8.07
+  Washington DC low   5 trades   $   -8.93
+  Austin low       9 trades   $   -9.35
+  Dallas low       3 trades   $  -10.28
+  Phoenix low      6 trades   $  -10.43
+  New York low     9 trades   $  -11.66
+  Denver low       6 trades   $  -11.83
+  New York        67 trades   $  -13.27
+  Boston low       7 trades   $  -13.90
+  Chicago low      6 trades   $  -14.18
+  Miami low        6 trades   $  -17.18
+  Houston low      3 trades   $  -17.19
+  Las Vegas       68 trades   $  -21.34
+  Atlanta         63 trades   $  -27.89
+  Boston          67 trades   $  -33.91
+  Miami           62 trades   $  -35.35
+  Los Angeles     68 trades   $  -35.74
+  Seattle         70 trades   $  -37.67
+  Dallas          65 trades   $  -38.67
+  Denver          63 trades   $  -44.90
+  San Antonio     65 trades   $  -49.14
+  Chicago         66 trades   $  -50.01
+  Minneapolis     68 trades   $  -66.72
+  New Orleans     61 trades   $ -111.90
+
+Forecast error (actual minus our forecast, °F):
+  Atlanta        avg +0.3 over 1 day(s)
+  Austin         avg +0.5 over 1 day(s)
+  Boston         avg +0.9 over 1 day(s)
+  Dallas         avg +1.9 over 1 day(s)
+  Las Vegas      avg -3.2 over 1 day(s)
+  Los Angeles    avg -0.2 over 1 day(s)
+  Miami          avg +0.4 over 1 day(s)
+  Minneapolis    avg +0.2 over 1 day(s)
+  New Orleans    avg -1.2 over 1 day(s)
+  New York       avg +2.2 over 1 day(s)
+  Oklahoma City  avg +0.2 over 1 day(s)
+  Philadelphia   avg +2.0 over 1 day(s)
+  San Antonio    avg +1.3 over 1 day(s)
+  Seattle        avg +3.1 over 1 day(s)
+  Washington DC  avg +2.2 over 1 day(s)
+Once a city has 10+ days, put its average into BIAS_F in config.py.
+
+Dashboard updated: open dashboard.html
+Weather bot scan  2026-12-31 19:44 UTC   (paper trading only)
+
+  New York  Fri Jan 01   forecast high 43.6°F  (range 41-46, anchored)
+    bracket          model yes ask  no ask   signal
+    41° or below        8%     1¢   100¢    
+    42-43°             40%    11¢    90¢    BUY YES @ 11¢  edge +14¢
+    44-45°             39%    66¢    35¢    BUY NO @ 35¢  edge +11¢
+    46-47°             12%    22¢    79¢    
+    48-49°              0%     2¢    99¢    
+    50° or above        0%     1¢   100¢    
+
+  Chicago  Fri Jan 01   forecast high 43.5°F  (range 41-47, anchored)
+    bracket          model yes ask  no ask   signal
+    42° or below       26%    18¢    87¢    
+    43-44°             53%    47¢    58¢    
+    45-46°             18%    37¢    68¢    
+    47-48°              3%     5¢    96¢    
+    49-50°              0%     1¢   100¢    
+    51° or above        0%     1¢   100¢    
+
+  Miami  Fri Jan 01   forecast high 72.2°F  (range 67-74, anchored)
+    bracket          model yes ask  no ask   signal
+    69° or below        5%     1¢   100¢    
+    70-71°             24%     1¢   100¢    
+    72-73°             56%     8¢    93¢    
+    74-75°             15%    72¢    29¢    
+    76-77°              0%    18¢    83¢    BUY NO @ 83¢  edge +7¢
+    78° or above        0%     2¢    99¢    
+
+  Austin  Fri Jan 01   forecast high 75.2°F  (range 68-80, anchored)
+    bracket          model yes ask  no ask   signal
+    75° or below       53%     5¢    96¢    
+    76-77°             22%    27¢    74¢    
+    78-79°             18%    44¢    60¢    BUY NO @ 60¢  edge +8¢
+    80-81°              6%    24¢    79¢    
+    82-83°              0%     2¢    99¢    
+    84° or above        0%     1¢   100¢    
+    (no trade: forecast runs too spread out, 68-80)
+
+  Los Angeles  Fri Jan 01   forecast high 62.6°F  (range 58-67, anchored)
+    bracket          model yes ask  no ask   signal
+    60° or below       16%     2¢    99¢    
+    61-62°             29%    17¢    88¢    
+    63-64°             38%    62¢    43¢    BUY NO @ 43¢  edge +6¢
+    65-66°             16%    24¢    79¢    
+    67-68°              1%     3¢    98¢    
+    69° or above        0%     1¢   100¢    
+
+  Denver  Fri Jan 01   forecast high 65.3°F  (range 57-71, anchored)
+    bracket          model yes ask  no ask   signal
+    56° or below        0%     6¢    95¢    
+    57-58°              2%     8¢    94¢    
+    59-60°              8%    25¢    81¢    
+    61-62°             20%    43¢    63¢    
+    63-64°             16%    26¢    79¢    
+    65° or above       54%     1¢   100¢    
+    (no trade: forecast runs too spread out, 57-71)
+
+  Philadelphia  Fri Jan 01   forecast high 46.7°F  (range 45-48, anchored)
+    bracket          model yes ask  no ask   signal
+    44° or below        4%     2¢    99¢    
+    45-46°             39%    21¢    80¢    BUY YES @ 21¢  edge +7¢
+    47-48°             51%    71¢    35¢    
+    49-50°              5%    12¢    92¢    
+    51-52°              0%     1¢   100¢    
+    53° or above        0%     1¢   100¢    
+
+  Phoenix  Fri Jan 01   forecast high 75.1°F  (range 71-79, anchored)
+    bracket          model yes ask  no ask   signal
+    73° or below       24%     1¢   100¢    
+    74-75°             29%    15¢    86¢    BUY YES @ 15¢  edge +6¢
+    76-77°             35%    70¢    32¢    BUY NO @ 32¢  edge +14¢
+    78-79°             11%    17¢    84¢    
+    80-81°              1%     2¢    99¢    
+    82° or above        0%     1¢   100¢    
+
+  Houston  Fri Jan 01   forecast high 74.5°F  (range 68-80, anchored)
+    bracket          model yes ask  no ask   signal
+    73° or below       29%     1¢   100¢    
+    74-75°             39%     9¢    92¢    BUY YES @ 9¢  edge +14¢
+    76-77°             25%    37¢    68¢    
+    78-79°              6%    47¢    57¢    BUY NO @ 57¢  edge +16¢
+    80-81°              1%    11¢    93¢    
+    82° or above        0%     1¢   100¢    
+    (no trade: forecast runs too spread out, 68-80)
+
+  Dallas  Fri Jan 01   forecast high 70.6°F  (range 65-74, anchored)
+    bracket          model yes ask  no ask   signal
+    72° or below       77%     4¢    97¢    
+    73-74°             21%    33¢    74¢    
+    75-76°              3%    48¢    57¢    BUY NO @ 57¢  edge +17¢
+    77-78°              0%    24¢    77¢    BUY NO @ 77¢  edge +10¢
+    79-80°              0%     2¢    99¢    
+    81° or above        0%     1¢   100¢    
+
+  San Antonio  Fri Jan 01   forecast high 76.8°F  (range 71-82, anchored)
+    bracket          model yes ask  no ask   signal
+    74° or below       20%     3¢    98¢    
+    75-76°             30%    25¢    81¢    
+    77-78°             21%    43¢    65¢    
+    79-80°             19%    33¢    74¢    
+    81-82°              9%    10¢    95¢    
+    83° or above        1%     1¢   100¢    
+
+  Minneapolis  Fri Jan 01   forecast high 34.7°F  (range 32-36, anchored)
+    bracket          model yes ask  no ask   signal
+    35° or below       73%    89¢    15¢    
+    36-37°             26%    11¢    92¢    BUY YES @ 11¢  edge +6¢
+    38-39°              1%     5¢    96¢    
+    40-41°              0%     1¢   100¢    
+    42-43°              0%     1¢   100¢    
+    44° or above        0%     1¢   100¢    
+
+  Oklahoma City  Fri Jan 01   forecast high 67.2°F  (range 56-73, anchored)
+    bracket          model yes ask  no ask   signal
+    64° or below       17%    44¢    60¢    BUY NO @ 60¢  edge +9¢
+    65-66°             17%    29¢    77¢    
+    67-68°             25%    18¢    86¢    
+    69-70°             25%    19¢    86¢    
+    71-72°             13%     1¢   100¢    
+    73° or above        2%     1¢   100¢    
+    (no trade: forecast runs too spread out, 56-73)
+
+  San Francisco  Fri Jan 01   forecast high 52.6°F  (range 48-58, anchored)
+    bracket          model yes ask  no ask   signal
+    50° or below       17%     2¢    99¢    
+    51-52°             30%    17¢    88¢    
+    53-54°             35%    47¢    57¢    
+    55-56°             15%    39¢    69¢    
+    57-58°              3%     3¢    98¢    
+    59° or above        0%     1¢   100¢    
+
+  Washington DC  Fri Jan 01   forecast high 48.1°F  (range 45-50, anchored)
+    bracket          model yes ask  no ask   signal
+    46° or below       14%     1¢   100¢    
+    47-48°             45%    14¢    91¢    BUY YES @ 14¢  edge +13¢
+    49-50°             38%    73¢    32¢    BUY NO @ 32¢  edge +12¢
+    51-52°              3%    22¢    84¢    
+    53-54°              0%     2¢    99¢    
+    55° or above        0%     1¢   100¢    
+
+  Boston  Fri Jan 01   forecast high 41.3°F  (range 39-45, anchored)
+    bracket          model yes ask  no ask   signal
+    38° or below        2%     2¢    99¢    
+    39-40°             29%    21¢    83¢    
+    41-42°             47%    54¢    53¢    
+    43-44°             19%    27¢    74¢    
+    45-46°              2%     3¢    98¢    
+    47° or above        0%     1¢   100¢    
+
+  Seattle  Fri Jan 01   forecast high 45.0°F  (range 40-49, anchored)
+    bracket          model yes ask  no ask   signal
+    42° or below        9%     1¢   100¢    
+    43-44°             34%     3¢    99¢    
+    45-46°             36%    28¢    78¢    
+    47-48°             18%    47¢    59¢    BUY NO @ 59¢  edge +8¢
+    49-50°              3%    30¢    75¢    BUY NO @ 75¢  edge +8¢
+    51° or above        0%     2¢    99¢    
+
+  Las Vegas  Fri Jan 01   forecast high 60.1°F  (range 56-67, anchored)
+    bracket          model yes ask  no ask   signal
+    54° or below        0%     1¢   100¢    
+    55-56°              5%     1¢   100¢    
+    57-58°             21%    12¢    93¢    
+    59-60°             32%    28¢    79¢    
+    61-62°             27%    42¢    64¢    
+    63° or above       15%    23¢    82¢    
+
+  Atlanta  Fri Jan 01   forecast high 55.8°F  (range 52-59, anchored)
+    bracket          model yes ask  no ask   signal
+    53° or below        8%     1¢   100¢    
+    54-55°             32%     4¢    97¢    
+    56-57°             47%    50¢    53¢    
+    58-59°             13%    43¢    60¢    BUY NO @ 60¢  edge +11¢
+    60-61°              0%     4¢    97¢    
+    62° or above        0%     1¢   100¢    
+
+  New Orleans  Fri Jan 01   forecast high 69.0°F  (range 64-73, anchored)
+    bracket          model yes ask  no ask   signal
+    65° or below        3%     1¢   100¢    
+    66-67°             14%     1¢   100¢    
+    68-69°             43%    16¢    92¢    BUY YES @ 16¢  edge +10¢
+    70-71°             31%    37¢    66¢    
+    72-73°              8%    49¢    59¢    BUY NO @ 59¢  edge +13¢
+    74° or above        0%     4¢    97¢    
+
+============================================================
+11 new paper trade(s) logged to paper_trades.csv:
+  New York       2027-01-01  42-43°       BUY YES @ 11¢  edge +14¢
+  Miami          2027-01-01  76-77°       BUY NO  @ 83¢  edge +7¢
+  Los Angeles    2027-01-01  63-64°       BUY NO  @ 43¢  edge +6¢
+  Philadelphia   2027-01-01  45-46°       BUY YES @ 21¢  edge +8¢
+  Phoenix        2027-01-01  76-77°       BUY NO  @ 32¢  edge +14¢
+  Dallas         2027-01-01  75-76°       BUY NO  @ 57¢  edge +17¢
+  Minneapolis    2027-01-01  36-37°       BUY YES @ 11¢  edge +6¢
+  Washington DC  2027-01-01  47-48°       BUY YES @ 14¢  edge +13¢
+  Seattle        2027-01-01  47-48°       BUY NO  @ 59¢  edge +8¢
+  Atlanta        2027-01-01  58-59°       BUY NO  @ 60¢  edge +11¢
+  New Orleans    2027-01-01  72-73°       BUY NO  @ 59¢  edge +13¢
+Run  python3 report.py  after markets settle to see results.
+Dashboard updated: open dashboard.html
